@@ -1,0 +1,23 @@
+[project]
+name = "conciliacio_bancaria"
+authors = [
+    { name = "QUALITASSOCIALTECH SCCL" }
+]
+description = "Harmonises bank statement Excel exports from different banks into a single standard table of categorised transactions"
+requires-python = ">=3.10"
+readme = "README.md"
+license = { file = "license.txt" }
+dynamic = ["version"]
+dependencies = [
+    # "frappe~=15.0.0" # Installed and managed by bench.
+    "pandas==2.2.2",
+    "xlsxwriter==3.2.0"
+]
+
+[build-system]
+requires = ["flit_core >=3.4,<4"]
+build-backend = "flit_core.buildapi"
+
+# These dependencies are only installed when developer mode is enabled
+[tool.bench.dev-dependencies]
+# package_name = "~=1.1.0"

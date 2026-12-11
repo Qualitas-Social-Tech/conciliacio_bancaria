@@ -1,0 +1,15 @@
+{
+  "name": "conciliacio_bancaria",
+  "version": "1.0.0",
+  "description": "Harmonises bank statement Excel exports from different banks into a single standard table of categorised transactions",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "postinstall": "cd bank_report_dashboard && yarn install",
+    "dev": "cd bank_report_dashboard && yarn dev",
+    "build": "cd bank_report_dashboard && yarn build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT"
+}

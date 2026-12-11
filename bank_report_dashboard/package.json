@@ -1,0 +1,26 @@
+{
+  "name": "bank_report_dashboard",
+  "private": true,
+  "license": "MIT",
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build --base=/assets/conciliacio_bancaria/bank_report_dashboard/ && yarn copy-html-entry",
+    "preview": "vite preview",
+    "copy-html-entry": "cp ../conciliacio_bancaria/public/bank_report_dashboard/index.html ../conciliacio_bancaria/www/bank_report_dashboard.html"
+  },
+  "dependencies": {
+    "axios": "^1.7.7",
+    "socket.io-client": "^4.5.1",
+    "vue": "^3.4.31",
+    "vue-router": "^4"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.5",
+    "autoprefixer": "^10.4.19",
+    "postcss": "^8.4.40",
+    "tailwindcss": "^3.4.6",
+    "vite": "^5.3.4"
+  }
+}
